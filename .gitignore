@@ -1,0 +1,81 @@
+# ---- Build output ----
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+# ---- Visual Studio / VS Code / Rider ----
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+_ReSharper*/
+
+# ---- ASP.NET Core ----
+appsettings.Development.json
+appsettings.*.Local.json
+wwwroot/dist/
+launchSettings.json
+
+# ---- NuGet ----
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+.nuget/
+
+# ---- Entity Framework ----
+*.mdf
+*.ldf
+*.ndf
+
+# ---- Test results ----
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+
+# ---- Publish profiles ----
+publish/
+PublishScripts/
+*.[Pp]ublish.xml
+
+# ---- User-specific files ----
+*.rsuser
+*.suo
+*.user
+*.sln.docstates
+
+# ---- MSBuild ----
+*.binlog
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Misc ----
+*.tlog
+*.log
+*.pdb
+*.swp
